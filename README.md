@@ -1,14 +1,10 @@
 # Sayed Mukhtar Faqiri
 ### Software Engineer | Web Development
-I Build Web Applications, Backend Systems, And Management Systems.
-
 ## What I Build
-
+- Commercial Websites
 - Web Applications
-- Backend Systems
 - Management Systems
-- Interactive Web Experiences
-- POS
+- Backend System
 
 ## Technologies
 - HTML
