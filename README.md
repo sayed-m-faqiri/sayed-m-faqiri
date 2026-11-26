@@ -61,7 +61,7 @@ My main focus is building complete software solutions — from the user interfac
 ##  🔧 Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,agent,AI&perline=5" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=5" />
 </p>
 
 ---
