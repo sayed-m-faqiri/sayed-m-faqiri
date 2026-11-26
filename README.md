@@ -4,10 +4,10 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Sayed%20Mukhtar%20Faqiri&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
 </p>
 
-<h1 align="center">👋I'm Sayed Mukhtar Faqiri</h1>
+<h1 align="center">I'm Sayed Mukhtar Faqiri</h1>
 
 <h3 align="center">
-  💻 Software Engineer | 🌐 Web Developer
+   Software Engineer |  Web Developer
 </h3>
 
 <p align="center">
@@ -16,33 +16,33 @@
 
 ---
 
-# 👨‍💻 About Me
+#  About Me
 I'm **Sayed Mukhtar Faqiri**, a Software Engineer focused on **Web Development**.
 I enjoy designing and developing modern web solutions that are fast, responsive, scalable and easy to maintain.
 My main focus is building complete software solutions — from the user interface to the backend and database.
 
-### 🎯 My Goals
+###  My Goals
 
-- 🌐 Develop modern web applications
-- ⚙️ Improve my backend development skills
-- 🚀 Build real-world software solutions
-- 📚 Improve software engineering practices
-- 🧠 Continuously learn new technologies
-- 🤝 Collaborate with developers and teams
+-  Develop modern web applications
+-  Improve my backend development skills
+-  Build real-world software solutions
+-  Improve software engineering practices
+-  Continuously learn new technologies
+-  Collaborate with developers and teams
 
 ---
 
-# 🚀 What I Build
+#  What I Build
 
-### 🌐 Commercial Websites
-### ⚡ Web Applications
-### 📊 Management Systems
-### 🔧 Backend Systems
+###  Commercial Websites
+###  Web Applications
+###  Management Systems
+###  Backend Systems
 ---
 
-# 🛠️ Technologies & Tools
+#  Technologies & Tools
 
-## 🎨 Frontend Development
+##  Frontend Development
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&perline=5" />
@@ -63,7 +63,7 @@ My main focus is building complete software solutions — from the user interfac
 ## 💻 Programming & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,git,github,vscode&perline=5" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,c#,git,github,vscode,,AI&perline=5" />
 </p>
 
 ---
@@ -92,11 +92,18 @@ Database
 
 Programming
 └── C++
+├── Python
+├── Java
+└── C#
+
+
 
 Tools
 ├── Git
 ├── GitHub
+├── AI Agents - n8n
 └── VS Code
+
 ```
 
 <!-- ======================= SOCIAL MEDIA ======================= -->
