@@ -40,25 +40,25 @@ My main focus is building complete software solutions — from the user interfac
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&perline=5" />
 </p>
 
-## ⚙️ Backend Development
+##  Backend Development
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express&perline=5" />
 </p>
 
-## 🗄️ Database
+##  Database
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=postgres&perline=5" />
 </p>
 
-## 💻 Programming
+##  Programming
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,java,c#&perline=5" />
 </p>
 
-##  🔧 Tools
+##   Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=5" />
@@ -66,7 +66,7 @@ My main focus is building complete software solutions — from the user interfac
 
 ---
 
-# 💡 Tech Stack
+#  Tech Stack
 ```text
 [████████████████████] Improve Software Engineering
 [██████████████████░░] Build Full-Stack Applications
@@ -104,7 +104,7 @@ Tools
 
 <!-- ======================= SOCIAL MEDIA ======================= -->
 
-<h2 align="center">Social Media🌐</h2>
+<h2 align="center">Social Media</h2>
 
 <p align="center">
   <a href="https://www.youtube.com/@sayed_m_faqiri">
