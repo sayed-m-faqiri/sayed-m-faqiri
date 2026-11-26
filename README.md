@@ -63,7 +63,7 @@ My main focus is building complete software solutions — from the user interfac
 ## 💻 Programming & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,java,c#,git,github,vscode,,AI&perline=5" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,csharp,git,github,vscode,ai,n8n&perline=5" />
 </p>
 
 ---
@@ -95,8 +95,6 @@ Programming
 ├── Python
 ├── Java
 └── C#
-
-
 
 Tools
 ├── Git
